@@ -121,6 +121,8 @@ Use an explicit state machine when modes change which events are legal, or when 
 - A transient computation does not need a durable state.
 - Restoration tests cross version and deployment boundaries.
 
+For crash recovery, repeated delivery, overload, or replay, use [the resilience and durability terms](references/resilience-and-durability.md). Keep execution, persisted state, safe repetition, and recovery ownership separate.
+
 A small machine fed validated domain values beats a large one that interprets raw rows.
 
 ## Agent-sized context: make the separation stick
